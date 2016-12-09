@@ -1,6 +1,6 @@
 ## TL;DR
 
-1. Running the macro: `udo name-of-the-macro.mac`. A sample macro is [available](MechanicsNext/Experimentation/HEDM_macros/CHESS_nf_ff_template.mac).
+1. Running the macro: `udo name-of-the-macro.mac`. A sample macro is [available](https://github.com/MechanicsNext/MechanicsNext/blob/master/Experimentation/HEDM_macros/CHESS_nf_ff_template.mac).
 2. Restarting the NF detector: `rams_ff_off rams_nf_on`
 3. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
 4. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
@@ -13,13 +13,14 @@
 2. Switch to stream mode in DIC GUI. Find rotation angle (ome) for a good face of the sample to be exactly in front of the DIC camera. Make sure that the gauge is centered in the DIC frame. If not change ramsz.
 3. Focus the DIC camera and take a few exposures. Change the exposure time until you get an image with good brightness, contrast.
 4. Open the images in NCORR 2D DIC software and find the strain distribution in the gauge. Since we are at 0 load, the strains should be zero with very small deviation.
-5. Do a test FF exposure with 0.25 s exposure time and attenuators set to ATT = 9 and ATTF = 0. Open the saved GE2 file in heXRD. Look at the intensity of the spots/rings without subtracting dark frame. It should be well below the saturation limit of ~16000 counts.
-6. Increase/decrease the ATT and ATTF settings until you get a good pattern.
-7. Switch to NF mode. Open slits to 0.25mm. Take a few sample exposures with 6s exposure time. Look at the images in imageJ. Type ctrl+shift+C to open the Adjust Brightness/Contrast dialogue. Click on Auto button. Make sure that the NF scans look bright enough.
-8. Load the sample to a reasonable load. Note the displacement. Take a few DIC exposures. Open the images in NCORR. Calculate the strain w.r.t. the no-load DIC exposures. Note the strain. Get the relation between the strain and displacement. You will use this to setup a displacement control experiment in SPEC.
-9. **Make sure that omega goes from 0 to 360. If different, make note.**
-10. **Ask what is the orientation of the detector w.r.t. lab frame. Make note.**
-11. **Insist on doing Ceria calibration. That data is useful for APS codes.**
+5. Discuss with the beam line scientist which energy would work the best for the sample and the type of data desired. E.g., for near-field, 55.6 keV seems to give brighter images compared to 60 keV for Nickel-Titanium. This is potentially due to a higher flux and a higher scintillator efficiency.
+6. Do a test FF exposure with 0.25 s exposure time and attenuators set to ATT = 9 and ATTF = 0. Open the saved GE2 file in heXRD. Look at the intensity of the spots/rings without subtracting dark frame. It should be well below the saturation limit of ~16000 counts.
+7. Increase/decrease ATT settings until you get a good pattern.
+8. Switch to NF mode. Open slits to 0.25mm. Take a few sample exposures with 6s exposure time. Look at the images in imageJ. Type ctrl+shift+C to open the Adjust Brightness/Contrast dialogue. Click on Auto button. Make sure that the NF scans look bright enough.
+9. Load the sample to a reasonable load. Note the displacement. Take a few DIC exposures. Open the images in NCORR. Calculate the strain w.r.t. the no-load DIC exposures. Note the strain. Get the relation between the strain and displacement. You will use this to setup a displacement control experiment in SPEC.
+10. **Make sure that omega goes from 0 to 360. If different, make note.**
+11. **Ask what is the orientation of the detector w.r.t. lab frame. Make note.**
+12. **Insist on doing Ceria calibration. That data is useful for APS codes.**
 
 ## During the experiment
 1. During NF scan, make sure the TIFF images are being saved. If not, kill the experiment. Type `rams_ff_off` and `rams_nf_on` in the SPEC console. Manually type the NF scan command in the terminal. You can copy+paste that from the macro.
