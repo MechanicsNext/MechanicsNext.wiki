@@ -1,6 +1,6 @@
 ## TL;DR
 
-1. Running the macro: `udo name-of-the-macro.mac`
+1. Running the macro: `udo name-of-the-macro.mac`. A sample macro is [available](Experimentation/HEDM_macros/CHESS_nf_ff_template.mac).
 2. Restarting the NF detector: `rams_ff_off rams_nf_on`
 3. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
 4. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
