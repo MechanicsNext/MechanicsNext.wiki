@@ -1,11 +1,13 @@
 ## TL;DR
 
 1. Running the macro: `udo name-of-the-macro.mac`. A sample macro is [available](https://github.com/MechanicsNext/MechanicsNext/blob/master/Experimentation/HEDM_macros/CHESS_nf_ff_template.mac).
-2. Restarting the NF detector: `rams_ff_off rams_nf_on`
-3. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
-4. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
-5. List current slit positions: `ws1`
-6. List current attenuation: `watt`
+2. Starting the NF detector: `sync_ff_off sync_nf_on`
+3. Starting the FF detector: `sync_nf_off sync_ff_on`
+4. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
+5. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
+6. List current slit positions: `ws1`
+7. List current attenuation: `watt`
+8. List current Z-stage position: `wm ramsz`
 
 ## Before starting experiment
 
