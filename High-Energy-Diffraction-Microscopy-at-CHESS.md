@@ -32,3 +32,9 @@
 ## After experiment
 1. Try grain reconstruction using heXRD or APS code.
 2. Get load data from SPEC.log using the MATLAB script. Calculate strain from NCORR. Plot stuff.
+
+## Data transfer from CHESS
+1. Talk with someone at the CHESS reception and obtain a CLASSE account. CLASSE account is different than a Cornell GuestID or NetID.
+2. Once you obtain a CLASSE account, take a look at the [CLASSE computing quick-start guide](https://wiki.classe.cornell.edu/Computing/WebHome?idle=false&passwordModified=true&publicOnly=true).
+3. Globus and SCP are [two ways of transferring data](https://wiki.classe.cornell.edu/CHESS/CHESSUsersDataTransfer).
+4. SCP seems to work just fine. On the computer where data needs to be transferred, `cd` to the data storage directory and run the `scp` command: `scp -r classe_username@lnx201.classe.cornell.edu:/nfs/chess/raw/current/station/username/* .`. Here `classe_username` is your CLASSE user id, `station` is the beam line (e.g., f2. All lowercase letters.), `username` is the directory name created on the AUX drive for data storage. An example would be: `scp -r paranjape_example@lnx201.classe.cornell.edu:/nfs/chess/raw/current/f2/paranjape/* .`. Data transfer may take several hours or days depending on the network conditions and the amount of data accumulated.
