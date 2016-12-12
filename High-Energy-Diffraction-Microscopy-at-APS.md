@@ -1,3 +1,5 @@
+Writeup courtesy of Prof. Branden Kappes.
+
 At APS we work on beamline 1-ID with Jun-Sang Park, Peter Kenesei, Ali Mashayeki and Roger (last name?). Jon Almer manages Sector 1.
 
 ###Before you go
