@@ -1,11 +1,11 @@
 #Installing MIDAS on Stampede
 
-0. `mkdir MIDAS; cd MIDAS`
-1. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
-2. cd to FF (`cd MIDAS/FF_HEDM`) and comment out NETCDF line (the line starting with `CFLAGSNETCDF`) in the `Makefile`. Add following line instead: `CFLAGSNETCDF=-I${TACC_NETCDF_INC} -L${TACC_NETCDF_LIB} -lnetcdf`
-3. In the terminal, `module load netcdf`
-4. Now make MIDAS FF code: `make orthros`
-5. Go to `./Orthros` and edit `sites32.xml` to following (main change is setting the scratch directory. You will need to rename `sites320.xml` to `sites32.xml` in case the latter is missing…)
+1. `mkdir MIDAS; cd MIDAS`
+2. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
+3. cd to FF (`cd MIDAS/FF_HEDM`) and comment out NETCDF line (the line starting with `CFLAGSNETCDF`) in the `Makefile`. Add following line instead: `CFLAGSNETCDF=-I${TACC_NETCDF_INC} -L${TACC_NETCDF_LIB} -lnetcdf`
+4. In the terminal, `module load netcdf`
+5. Now make MIDAS FF code: `make orthros`
+6. Go to `./Orthros` and edit `sites32.xml` to following (main change is setting the scratch directory. You will need to rename `sites320.xml` to `sites32.xml` in case the latter is missing…)
 ```text
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns="http://www.ci.uchicago.edu/swift/SwiftSites">
@@ -43,4 +43,4 @@
 </config>
 ```
 
-6. No additional changes needed. In the job file make sure to include “module load netcdf/4.3.3.1”.  Do a trial run.
+No additional changes needed. In the job file make sure to include “module load netcdf/4.3.3.1”.  Do a trial run.
