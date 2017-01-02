@@ -1,0 +1,46 @@
+#Installing MIDAS on Stampede
+
+0. `mkdir MIDAS; cd MIDAS`
+1. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
+2. cd to FF (`cd MIDAS/FF_HEDM`) and comment out NETCDF line (the line starting with `CFLAGSNETCDF`) in the `Makefile`. Add following line instead: `CFLAGSNETCDF=-I${TACC_NETCDF_INC} -L${TACC_NETCDF_LIB} -lnetcdf`
+3. In the terminal, `module load netcdf`
+4. Now make MIDAS FF code: `make orthros`
+5. Go to `./Orthros` and edit `sites32.xml` to following (main change is setting the scratch directory. You will need to rename `sites320.xml` to `sites32.xml` in case the latter is missing…)
+```text
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.ci.uchicago.edu/swift/SwiftSites">
+
+ <pool handle="localhost">
+   <execution provider="local"/>
+   <filesystem provider="local"/>
+   <workdirectory>/scratch/04132/harshad/</workdirectory>
+ </pool>
+
+ <pool handle="cluster">
+   <execution provider="local"/>
+   <!-- Set number of jobs and nodes per job here: -->
+   <profile namespace="globus" key="slots">1</profile>
+   <profile namespace="globus" key="maxnodes">1</profile>
+   <profile namespace="globus" key="nodegranularity">1</profile>
+   <profile namespace="globus" key="jobsPerNode">32</profile> <!-- apps per node! -->
+   <profile namespace="karajan" key="jobThrottle">3.19</profile> <!-- eg .11 -> 12 -->
+
+   <!-- Set estimated app time (maxwalltime) and requested job time (maxtime) here: -->
+   <profile namespace="globus" key="maxWalltime">20:50:00</profile>
+   <profile namespace="globus" key="maxtime">172000</profile>  <!-- in seconds! -->
+
+   <!-- Set data staging model and work dir here: -->
+   <filesystem provider="local"/>
+   <workdirectory>/scratch/04132/harshad/</workdirectory>
+
+   <!-- Typically leave these constant: -->
+   <!-- <profile namespace="globus" key="slurm.exclusive">false</profile> -->
+   <profile namespace="globus" key="highOverAllocation">100</profile>
+   <profile namespace="globus" key="lowOverAllocation">100</profile>
+   <profile namespace="karajan" key="initialScore">10000</profile>
+ </pool>
+
+</config>
+```
+
+6. No additional changes needed. In the job file make sure to include “module load netcdf/4.3.3.1”.  Do a trial run.
