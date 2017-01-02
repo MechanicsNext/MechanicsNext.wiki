@@ -1,4 +1,3 @@
-#Installing MIDAS on Stampede
 
 1. `mkdir MIDAS; cd MIDAS`
 2. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
