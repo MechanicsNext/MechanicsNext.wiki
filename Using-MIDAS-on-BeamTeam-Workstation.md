@@ -1,3 +1,5 @@
+#Installation
+
 1. `mkdir MIDAS; cd MIDAS`
 2. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
 3. cd to FF (`cd MIDAS/FF_HEDM`)
