@@ -5,3 +5,4 @@
 * Softwares
     * [MIDAS on Stampede](https://github.com/MechanicsNext/MechanicsNext/wiki/Using-MIDAS-on-Stampede)
     * [MIDAS on BeamTeam Workstation](https://github.com/MechanicsNext/MechanicsNext/wiki/Using-MIDAS-on-BeamTeam-Workstation)
+    * [heXRD on BeamTeam Workstation](https://github.com/MechanicsNext/MechanicsNext/wiki/heXRD-on-W315-Workstation)
