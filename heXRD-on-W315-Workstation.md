@@ -9,4 +9,4 @@
 `conda install hexrd`
 5. If everything worked out, you should have hexrd installed and ready to use.  
 `hexrd gui`
-6. To update heXRD, ``
+6. To update heXRD, `conda update hexrd`
