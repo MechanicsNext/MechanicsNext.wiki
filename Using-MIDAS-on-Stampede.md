@@ -6,6 +6,8 @@
 4. In the terminal, `module load netcdf`
 5. Now make MIDAS FF code: `make orthros`
 6. Go to `./Orthros` and edit `sites32.xml` to following (main change is setting the scratch directory. You will need to rename `sites320.xml` to `sites32.xml` in case the latter is missing…)
+7. Also edit `Orthros/SHMOperators.sh` and `Orthros/SHMOperatorsTracking.sh` to replace `scp` commands with `cp` commands for 16 and 32 cores.
+8. Remove commands containing `qstat` from `MIDAS_V3_FarField_Layers`.
 ```text
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns="http://www.ci.uchicago.edu/swift/SwiftSites">
