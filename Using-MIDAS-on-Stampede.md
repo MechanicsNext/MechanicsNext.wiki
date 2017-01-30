@@ -46,7 +46,7 @@
 </config>
 ```
 
-No additional changes needed. In the job file make sure to include “module load netcdf/4.3.3.1”.  Do a trial run. A sample job file is below.
+No additional changes needed. In the job file make sure to include “module load netcdf/4.3.3.1”.  Do a trial run. A sample job file is below. For now, we need large memory.
 
 ```text
 #!/bin/bash
@@ -54,10 +54,10 @@ No additional changes needed. In the job file make sure to include “module loa
 #SBATCH -J SSMIDAS          # Job name
 #SBATCH -o SSMIDAS.%j.out   # stdout; %j expands to jobid
 #SBATCH -e SSMIDAS.%j.err   # stderr; skip to combine stdout and stderr
-#SBATCH -p normal           # queue
+#SBATCH -p largemem         # queue
 #SBATCH -N 1                # Number of nodes, not cores (16 cores/node)
-#SBATCH -n 16               # Total number of MPI tasks (if omitted, n=N)
-#SBATCH -t 00:10:00         # max time
+#SBATCH -n 32               # Total number of MPI tasks (if omitted, n=N)
+#SBATCH -t 01:00:00         # max time
 
 module load netcdf/4.3.3.1
 ~/.MIDAS/MIDAS_V3_FarFieldLayers parameters_load0.txt 1 5 16
