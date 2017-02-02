@@ -8,6 +8,7 @@
 4. In the terminal, `module load netcdf`
 5. Now make MIDAS FF code: `make local`
 6. Go to `./local` and edit `sites.xml` to contain the following (main change is setting the scratch directory.)
+7. In this step, we will replace the current version of Swift with `Swift 0.95 RC6 swift-r7900 cog-r3908`. Go to `~/.MIDAS/swift/` and delete all the contents of that folder. Download the [older swift version](https://dl.dropboxusercontent.com/u/4101760/swift.zip). Unzip the file.
 
 ```text
 <?xml version="1.0" encoding="UTF-8"?>
