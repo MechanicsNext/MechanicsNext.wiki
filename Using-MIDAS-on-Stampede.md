@@ -2,9 +2,9 @@
 
 ## After Dec 2016
 
-1. `mkdir MIDAS; cd MIDAS`
+1. In your home directory, create a new folder for MIDAS. `mkdir MIDAS; cd MIDAS`
 2. Clone MIDAS from Github `git clone https://github.com/marinerhemant/MIDAS`
-3. cd to FF (`cd MIDAS/FF_HEDM`) and comment out NETCDF line (the line starting with `CFLAGSNETCDF`) in the `Makefile`. Add following line instead: `CFLAGSNETCDF=-I${TACC_NETCDF_INC} -L${TACC_NETCDF_LIB} -lnetcdf`
+3. cd to FF source directory (`cd MIDAS/FF_HEDM`) and comment out NETCDF line (the line starting with `CFLAGSNETCDF`) in the `Makefile`. Add following line instead: `CFLAGSNETCDF=-I${TACC_NETCDF_INC} -L${TACC_NETCDF_LIB} -lnetcdf`
 4. In the terminal, `module load netcdf`
 5. Now make MIDAS FF code: `make local`
 6. Go to `./local` and edit `sites.xml` to contain the following (main change is setting the scratch directory.)
