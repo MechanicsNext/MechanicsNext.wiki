@@ -10,7 +10,11 @@
 7. Open `sites.conf` and change all occurances of `workDirectory: ${env.HOME}"/swiftwork"` with `workDirectory: ${env.SCRATCH}"/swiftwork"`
 8. At the top of the `sites.conf` file set `maxParallelTasks` and `initialParallelTasks` both to 50. At the bottom of the `sites.conf` file, change `maxForeachThreads` to 100.
 9. `cd ~/scratch; mkdir swiftwork`
-10. Create test job, parameter file etc. Run with following job file.
+10. Create a test job. `cd ~/scratch; mkdir MIDAS_test; cd MIDAS_test`.
+11. Copy test files from software-dev account: `scp software-dev@138.67.40.219:/media/beamteam/ANALYSIS/Infrastructure/Mio_MIDAS_test_folder/*.* .`
+12. Edit the paths in the top few lines of the `parameters_00.txt` file to point to your account.
+13. Run the job: `sbatch steel_00.job`. This should run without errors.
+14. Following job file can be used as a template.
 
 ```
 #!/bin/bash
