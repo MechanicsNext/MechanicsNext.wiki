@@ -1,6 +1,11 @@
 # Installation
 
-## Latest
+Download working installation zip file. Unzip to .MIDAS and ~/bins/MIDAS. Replace paths. `sed -i -- 's/\/u\/eu\/ei\/hparanja\//\/u\/cb\/do\/ghommer\//g' *.*`
+
+## Before March 2017: Does not work. 
+
+Error with swift memory usage
+
 1. From the home directory, `cd bins`.
 2. Clone the MIDAS Github repo. `git clone https://github.com/marinerhemant/MIDAS; cd MIDAS/FF_HEDM`.
 3. Run `sed -i -- 's/\/opt\//\/bins\//g' GetPackages.sh`
