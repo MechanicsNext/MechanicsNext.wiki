@@ -9,12 +9,13 @@
 6. `sed -i -- 's/\/opt\//\/bins\//g' *.*`
 7. Open `sites.conf` and change all occurances of `workDirectory: ${env.HOME}"/swiftwork"` with `workDirectory: ${env.SCRATCH}"/swiftwork"`
 8. At the top of the `sites.conf` file set `maxParallelTasks` and `initialParallelTasks` both to 50. At the bottom of the `sites.conf` file, change `maxForeachThreads` to 100.
-9. `cd ~/scratch; mkdir swiftwork`
-10. Create a test job. `cd ~/scratch; mkdir MIDAS_test; cd MIDAS_test`.
-11. Copy test files from software-dev account: `scp software-dev@138.67.40.219:/media/beamteam/ANALYSIS/Infrastructure/Mio_MIDAS_test_folder/*.* .`
-12. Edit the paths in the top few lines of the `parameters_00.txt` file to point to your account.
-13. Run the job: `sbatch steel_00.job`. This should run without errors.
-14. Following job file can be used as a template.
+9. There is probably a typo in the `Cluster/SHMOperators.sh`. At the end of the file, add a line with `cp Spots.bin Data.bin nData.bin ExtraInfo.bin /dev/shm`.
+10. `cd ~/scratch; mkdir swiftwork`
+11. Create a test job. `cd ~/scratch; mkdir MIDAS_test; cd MIDAS_test`.
+12. Copy test files from software-dev account: `scp software-dev@138.67.40.219:/media/beamteam/ANALYSIS/Infrastructure/Mio_MIDAS_test_folder/*.* .`
+13. Edit the paths in the top few lines of the `parameters_00.txt` file to point to your account.
+14. Run the job: `sbatch steel_00.job`. This should run without errors.
+15. Following job file can be used as a template.
 
 ```
 #!/bin/bash
