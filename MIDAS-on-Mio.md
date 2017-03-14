@@ -1,6 +1,6 @@
-#Installation
+# Installation
 
-##Latest
+## Latest
 1. From the home directory, `cd bins`.
 2. Clone the MIDAS Github repo. `git clone https://github.com/marinerhemant/MIDAS; cd MIDAS/FF_HEDM`.
 3. Run `sed -i -- 's/\/opt\//\/bins\//g' GetPackages.sh`
@@ -26,7 +26,7 @@
 ~/.MIDAS/MIDAS_V4_FarField_Layers parameters_00.txt 1 5 1 1 local ghommer@mines.edu
 ```
 
-##Before February 2017
+## Before February 2017
 1. From the home directory, `cd bins`.
 2. Clone the MIDAS Github repo. `git clone https://github.com/marinerhemant/MIDAS; cd MIDAS/FF_HEDM`.
 3. Install MIDAS. `make local`.
