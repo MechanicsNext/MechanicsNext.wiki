@@ -8,3 +8,4 @@
     * [MIDAS on Mio](https://github.com/MechanicsNext/MechanicsNext/wiki/MIDAS-on-Mio)
     * [heXRD on BeamTeam Workstation](https://github.com/MechanicsNext/MechanicsNext/wiki/heXRD-on-W315-Workstation)
     * [heXRD on Stampede](https://github.com/MechanicsNext/MechanicsNext/wiki/heXRD-on-Stampede)
+    * [Abaqus on Mio](https://github.com/MechanicsNext/MechanicsNext/wiki/Abaqus-on-Mio)
