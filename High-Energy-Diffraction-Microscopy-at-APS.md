@@ -2,11 +2,11 @@ Writeup courtesy of Prof. Branden Kappes.
 
 At APS we work on beamline 1-ID with Jun-Sang Park, Peter Kenesei, Ali Mashayeki and Roger (last name?). Jon Almer manages Sector 1.
 
-###Before you go
+### Before you go
 
 TBW
 
-###Running
+### Running
 
 The experiments at APS have many requirements, and there is quite a lot of "tribal knowledge" imparted when you run. This is intended to be a reference for some of that knowledge. Please excuse its initial disjointedness.
 
@@ -20,7 +20,7 @@ Several coordinate systems are at play. The most important one is lab coordinate
 
 Experiments are controlled through the Spec interface with commands designed and developed by the beamline scientists at APS. These are project-specific, but many of the processes will be similar.
 
-#####Biaxial
+##### Biaxial
 
 Main POC: Garrison Homer
 
@@ -28,7 +28,7 @@ After mounting your sample and getting it roughly aligned along the X-ray beam, 
 
 Before taking any steps, be sure your X-ray intensity is in the right ballpark. There is no hard and fast rule for how to do this; experience guides which attenuation to set initially.
 
-######Alignment
+###### Alignment
 
 This aligns the center of the sample in the beam. The sample is rotated to four orthogonal positions: -180&deg; and 0&deg; to set the sample X stage and -90&deg; and +90&deg; to set the sample Z stage.
 
@@ -51,7 +51,7 @@ This aligns the center of the sample in the beam. The sample is rotated to four 
     7. Set the sample X stage to $(X(-180) + X(0))/2$
     8. Set the sample Z stage to $(Z(-90) + Z(90))/2$
 
-######Attenuation
+###### Attenuation
 
 This step sets the attenuation to avoid saturating the detector. With dark subtraction, saturation occurs at ~14300; without dark subtraction, ~16364. Practically shoot for final intensities between 8k and 10k when setting attenuation.
 
@@ -143,7 +143,7 @@ There are three attenuators: 51 (ATTEN), 55 (Foil), and 16 (C ATTEN). 16 is a co
 
 It is useful to record the file number, attenuator settings maximum observed intensity and angle over which the scan was performed in the log book. Leave a few empty lines in case, through the duration of the run, larger, more intense grains are illuminated and the attenuators must be adjusted.
 
-######HEDM
+###### HEDM
 
 With the sample aligned and the attenuation set, running an HEDM scan is a single command:
 
