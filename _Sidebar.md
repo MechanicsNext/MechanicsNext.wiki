@@ -9,3 +9,5 @@
     * [heXRD on BeamTeam Workstation](https://github.com/MechanicsNext/MechanicsNext/wiki/heXRD-on-W315-Workstation)
     * [heXRD on Stampede](https://github.com/MechanicsNext/MechanicsNext/wiki/heXRD-on-Stampede)
     * [Abaqus on Mio](https://github.com/MechanicsNext/MechanicsNext/wiki/Abaqus-on-Mio)
+* Data Analysis
+    * [NF-HEDM using heXRD](https://github.com/MechanicsNext/MechanicsNext/wiki/Near-field-HEDM-using-heXRD)
