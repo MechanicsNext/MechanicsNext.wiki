@@ -2,5 +2,9 @@ Demo files are in `/tmp/x_hp4504/CLASSE_shortcuts/chess_aux/f2/paranjape-589-1/d
 
 ## CeO2 calibration
 
-1. Load CeO2-0329 data and dark file in heXRD. Set horizontal flip, correct energy etc. Show rings. Tweak LSD, XY center etc. until you get a good visual fit. Click `run fit` to calibrate detector parameters.
-2. 
+1. Load CeO2-0329 data and dark file in heXRD. Set horizontal flip, correct energy etc. Show rings. Tweak LSD, XY center etc. until you get a good visual fit. Click `run fit` to calibrate detector parameters. For `Binned fit` make sure enough `range` is given for the rings.
+2. Do for both 0 and 180 degree datasets. Take mean. Save the detector file.
+3. Use `ruby_v.yaml` to calibrate ruby. `hexrd find-orientations clean ruby_v.yml`. Make sure `accepted_orientations.dat` for three orientations.
+4. Run `hexrd fit-grains ruby_v.yml`
+
+
