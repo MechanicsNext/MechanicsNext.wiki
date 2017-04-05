@@ -1,13 +1,38 @@
-## TL;DR
+## Useful commands
 
 1. Running the macro: `udo name-of-the-macro.mac`. A sample macro is [available](https://github.com/MechanicsNext/MechanicsNext/blob/master/Experimentation/HEDM_macros/CHESS_nf_ff_template.mac).
-2. Starting the NF detector: `sync_ff_off sync_nf_on`
-3. Starting the FF detector: `sync_nf_off sync_ff_on`
-4. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
-5. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
-6. List current slit positions: `ws1`
-7. List current attenuation: `watt`
-8. List current Z-stage position: `wm ramsz`
+2. Compile a macro so that the functions in it are available for running from the command line: `qdo name-of-the-macro.mac`
+3. Starting the NF detector: `sync_ff_off; sync_nf_on`
+4. Starting the FF detector: `sync_nf_off; sync_ff_on`
+5. A typical NF scan: `slew_ome 0 360 NUMBER_OF_TOTALFRAMES EXPOSURE_TIME`
+6. A typical FF scan (360 deg): `slew_ome 0 360 NUMBER_OF_TOLTALFRAMES EXPOSURE_TIME`
+7. List current Z-stage position: `wm ramsz`
+8. Setting beam height: `set_beam_height HEIGHT_IN_MM`
+9. List current slit positions: `ws1`
+10. Setting attenuation: `atten ATTEN_VALUE_IN_QUARTER_INCREMENTS`
+11. List current attenuation: `watt`
+12. Go to force control for RAMS load frame: `rams_force_on`
+13. In force control, increase force to N Newton: `mv_force N_NEWTON`
+14. Turn off force control: `rams_force_off`
+15. Recenter beam to some recognizable feature in the sample using NF live view.
+```
+sync_ff_off
+sync_nf_on
+atten 1.5
+umv nfbsz -2
+nf_stream_on
+opens
+set_beam_height 0.35
+# tweak ramsz until the feature of choice is at the center
+tw_ramsz 0.01
+# and the set center to 0
+set ramsz 0
+closes
+set_beam_height 0.12
+umv nfbsz 0
+nf_stream_off
+sync_nf_off
+```
 
 ## Before starting experiment
 
