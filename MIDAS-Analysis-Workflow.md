@@ -4,7 +4,7 @@ This document briefly summarizes the workflow for analyzing far-field HEDM data 
 
 # Analysis workflow
 
-## Step 1: Detector distance and center calibration using CeO_2
+## Step 1: Detector distance and center calibration using CeO~2~
 
 ## Step 2: Friedel pair determination using 301LSS (Steel)
 
