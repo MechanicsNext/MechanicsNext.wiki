@@ -16,7 +16,7 @@ Several coordinate systems are at play. The most important one is lab coordinate
     +Y is up (toward the ceiling)
     +X is outboard (toward the door of the hutch)
 
-####Spec
+#### Spec
 
 Experiments are controlled through the Spec interface with commands designed and developed by the beamline scientists at APS. These are project-specific, but many of the processes will be similar.
 
