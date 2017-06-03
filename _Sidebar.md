@@ -2,7 +2,7 @@
 * Experimental
     * [HEDM at APS](https://github.com/MechanicsNext/MechanicsNext/wiki/High-Energy-Diffraction-Microscopy-at-APS)
     * [HEDM at CHESS](https://github.com/MechanicsNext/MechanicsNext/wiki/High-Energy-Diffraction-Microscopy-at-CHESS)
-* Softwares
+* Software
     * [MIDAS on Stampede](https://github.com/MechanicsNext/MechanicsNext/wiki/Using-MIDAS-on-Stampede)
     * [MIDAS on BeamTeam Workstation](https://github.com/MechanicsNext/MechanicsNext/wiki/Using-MIDAS-on-BeamTeam-Workstation)
     * [MIDAS on Mio](https://github.com/MechanicsNext/MechanicsNext/wiki/MIDAS-on-Mio)
