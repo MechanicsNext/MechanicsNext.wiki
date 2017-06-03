@@ -2,12 +2,14 @@
 
 This document briefly summarizes the workflow for analyzing far-field HEDM data using [MIDAS](https://www1.aps.anl.gov/science/scientific-software/midas). The workflow consists of four steps for calibrating the detector parameters and one final step for analyzing the actual data.
 
-# Step 1: Detector distance and center calibration using CeO~2
+# Analysis workflow
 
-# Step 2: Friedel pair determination using 301LSS (Steel)
+## Step 1: Detector distance and center calibration using CeO_2
 
-# Step 3: Using Friedel pairs to determine tilt and wedge
+## Step 2: Friedel pair determination using 301LSS (Steel)
 
-# Step 4: Calibration verification
+## Step 3: Using Friedel pairs to determine tilt and wedge
 
-# Step 5: Data analysis
+## Step 4: Calibration verification
+
+## Step 5: Data analysis
