@@ -11,3 +11,4 @@
     * [Abaqus on Mio](https://github.com/MechanicsNext/MechanicsNext/wiki/Abaqus-on-Mio)
 * Data Analysis
     * [NF-HEDM using heXRD](https://github.com/MechanicsNext/MechanicsNext/wiki/Near-field-HEDM-using-heXRD)
+    * [FF-HEDM using MIDAS](https://github.com/MechanicsNext/MechanicsNext/wiki/MIDAS-Analysis-Workflow)
