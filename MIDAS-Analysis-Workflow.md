@@ -23,16 +23,24 @@ Use the refined detector parameters from Step 1 in the [sample parameter file](h
 This step can take 10-30 minutes depending on the &#969; step size used and rings specified. Once the `Radius_...` files is available, import it in Excel. Sort by the spot intensity (`IMax` column). Look for two pairs of spots such that each pair is separated by 180&#176; in &#969; and the two pairs together form an X. Then find one more Friedel pair. An example of three pairs of spots found this way is shown below. Note that the spots are sorted (ascending) in &#969;.
 
 ```
-SpotsWedge            1249.267301       125.797883  -137.428348  ### SPOT 1 TO USE FOR WEDGE ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
-SpotsWedge            1250.816601       1931.102321  43.07878    ### SPOT 2 TO USE FOR WEDGE ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
-SpotsTX               1172.475209       109.118041  -102.981482  ### SPOT 1 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA) IN INCREASING OMEGA
-SpotsTX               883.132269        1945.060959 -43.231082   ### SPOT 2 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
-SpotsTX               1171.906706       1945.965658  77.846335   ### SPOT 3 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
-SpotsTX               890.292633        108.256247   137.548646  ### SPOT 4 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
+SpotsWedge   1249.267301       125.797883  -137.428348  ### SPOT 1 TO USE FOR WEDGE ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
+SpotsWedge   1250.816601       1931.102321  43.07878    ### SPOT 2 TO USE FOR WEDGE ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
+SpotsTX      1172.475209       109.118041  -102.981482  ### SPOT 1 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA) IN INCREASING OMEGA
+SpotsTX      883.132269        1945.060959 -43.231082   ### SPOT 2 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
+SpotsTX      1171.906706       1945.965658  77.846335   ### SPOT 3 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
+SpotsTX      890.292633        108.256247   137.548646  ### SPOT 4 TO USE FOR TILTZ ANGLE DETERMINATION (X ON DETECTOR FIT2D, Y ON THE DETECTOR FIT2D, OMEGA)
 ```
 
 ## Step 3: Using Friedel pairs to determine tilt and wedge
 
+Use the Friedel pair information obtained in Step 2, together with [sample parameter files for this step](https://github.com/MechanicsNext/MechanicsNext/tree/master/Experimentation/HEDM_MIDAS_calibration_template/Step_3_wedge_tiltx) to determine `tiltx` and `wedge`. Also use the refined detector parameters from Step 1. To determine `tiltx` run `midas_tiltx Parameters_TiltX.txt` and to determine `wedge` run `midas_wedge Parameters_Wedge.txt`. Perform at least two iterations of this step. Each time feed the returned `tiltx` or `wedge` values back in the parameter file.
+
+Now you should have a good calibration for all detector parameters.
+
 ## Step 4: Calibration verification
+
+As a first verification, import the calibrated parameters in heXRD GUI. Load the material data and raw GE2/3 files for your data. Select `Show rings` checkbox on the right panel of heXRD. Visually inspect if the rings fall reasonably on the spots in the data. At this point, you can make small tweaks to improve calibration. 
+
+A final verification is to run the steel or ruby data again with all the calibrated parameters. You should get grains with high completeness (> 80%). For steel data, the square cross-section of the specimen should reflect in the grain center-of-mass data.
 
 ## Step 5: Data analysis
