@@ -44,3 +44,5 @@ As a first verification, import the calibrated parameters in heXRD GUI. Load the
 A final verification is to run the steel or ruby data again with all the calibrated parameters. You should get grains with high completeness (> 80%). For steel data, the square cross-section of the specimen should reflect in the grain center-of-mass data.
 
 ## Step 5: Data analysis
+
+Actual data analysis is same as Step 4 steel verification.
