@@ -16,6 +16,12 @@ Repeat this step for the other CeO<sub>2</sub> image. Finally take the average o
 
 ## Step 2: Friedel pair determination using 301LSS (Steel)
 
+Since CeO<sub>2</sub> data is powder (i.e., it does not have spots), it cannot be used to determine the detector tilt around the beam axis (`tiltx`) and the wedge (deviation of sample rotation axis from the vertical). For this purpose, we need a polycrystal standard. Ruby is one common standard. However, 301L stainless steel used by some groups at APS 1ID and CHESS F2. For ruby or steel, the goal of this step is the same: To find three pairs of spots that come from symmetric Friedel pairs. Friedel pairs are pairs of spots that originate from `(h k l)` and `(-h -k -l)` planes. Symmetric Fridel pairs are separated in &#969; by 180&#176;.
+
+Use the refined detector parameters from Step 1 in the [sample parameter file](https://github.com/MechanicsNext/MechanicsNext/blob/master/Experimentation/HEDM_MIDAS_calibration_template/Step_2_Friedel_pairs_steel/Parameters_SS_FarFieldV2MultiRing.txt) for this step. Change the wavelength, file paths, rings, and thresholds in the parameter file to correspond to the steel or ruby data. Run MIDAS using `midas_ff Parameters_SS_FarFieldV2MultiRing.txt 1 1 8`. The command `midas_ff` is for running an actual grain reconstruction analysis. However, in this step, all we need are spot data files (they are csv files in the result (seed) folder and start with name `Radius_`). The second parameter in the command is the parameter file name. Third and fourth parameter are start and end layer respectively. For calibration, they are 1, 1. The last parameter is the number of processors.
+
+
+
 ## Step 3: Using Friedel pairs to determine tilt and wedge
 
 ## Step 4: Calibration verification
