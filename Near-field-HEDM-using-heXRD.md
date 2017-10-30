@@ -7,6 +7,8 @@ In our experience, NF-HEDM work the best when the material has relatively undefo
 1. Since NF-HEDM measurements need corresponding FF-HEDM measurements, select appropriate specimen volume based on available time. Divide the volume into a reasonable number of layers based on the grain size. Smaller layer height means less busy FF-HEDM and NF-HEDM data, but longer data acquisition times. For NF-HEDM, the layer size should be less than 500 micron. This is because the beam stop is approximately 540 micron tall and a layer height close to or larger than 500 microns leads to streaking.
 2. Select appropriate beam energy so that enough rings are present in both FF-HEDM and NF-HEDM data as well as the spots are well-separated. Particularly for NF-HEDM, make sure that not a lot of spots are obscured by the beam stop.
 3. Perform FF-HEDM and NF-HEDM measurements in each layer at each loading step (if doing in-situ testing).
+4. Analyze FF-HEDM data using heXRD and obtain crystal orientations present in each layer.
+5. Perform NF-HEDM analysis using the orientations and Retiga detector calibration.
 
 <!--Demo files are in `/tmp/x_hp4504/CLASSE_shortcuts/chess_aux/f2/paranjape-589-1/data_reduction_demo`
 
